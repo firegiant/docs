@@ -2,7 +2,7 @@
 title: Development
 ---
 
-So you want to hack on the WiX Toolset? Excellent! WiX development happens on [GitHub](https://github.com/wixtoolset/), so you'll need an account there. You'll need to create a fork of the Git repository for [WiX v4](http://github.com/wixtoolset/wix4) on GitHub and clone it to your development machine.
+So you want to hack on the WiX Toolset? Excellent! WiX development happens on [GitHub](https://github.com/wixtoolset/), so you'll need an account there. You'll need to create a fork of the [WiX Git repository for on GitHub](http://github.com/wixtoolset/wix) and clone it to your development machine.
 
 1. **Find something to work on.** Take a look at the [issues database](https://github.com/wixtoolset/issues/issues) for issues labeled [`up for grabs`](https://github.com/wixtoolset/issues/issues?q=is%3Aopen+is%3Aissue+label%3A%22up+for+grabs%22). If you have an idea for a new feature, [open a new feature request](https://github.com/wixtoolset/issues/issues/new/choose).
 2. **Stake your claim.** If the issue is marked *No one assigned*, add a comment indicating that you want to work on it.

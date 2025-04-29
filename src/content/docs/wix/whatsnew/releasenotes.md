@@ -246,32 +246,32 @@ WiX v4.0.1 was a maintenance release of WiX v4 that [fixes a number of annoyance
 
 ### Contributors
 
-[@robmen](https://github.com/wixtoolset/wix4/commits?author=robmen), [@rseanhall](https://github.com/wixtoolset/wix4/commits?author=rseanhall), and [@barnson](https://github.com/wixtoolset/wix4/commits?author=barnson) took their maintainer duties seriously during the development of WiX v4. They were joined by many others, who have our thanks!
+[@robmen](https://github.com/wixtoolset/wix/commits?author=robmen), [@rseanhall](https://github.com/wixtoolset/wix/commits?author=rseanhall), and [@barnson](https://github.com/wixtoolset/wix/commits?author=barnson) took their maintainer duties seriously during the development of WiX v4. They were joined by many others, who have our thanks!
 
-- [@cpuwzd](https://github.com/wixtoolset/wix4/commits?author=cpuwzd)
-- [@nirbar](https://github.com/wixtoolset/wix4/commits?author=nirbar)
-- [@japarson](https://github.com/wixtoolset/wix4/commits?author=japarson)
-- [@drolevar](https://github.com/wixtoolset/wix4/commits?author=drolevar)
-- [@MarkStega](https://github.com/wixtoolset/wix4/commits?author=MarkStega)
-- [@hymccord](https://github.com/wixtoolset/wix4/commits?author=hymccord)
-- [@jchoover](https://github.com/wixtoolset/wix4/commits?author=jchoover)
-- [@AlexKubiesa](https://github.com/wixtoolset/wix4/commits?author=AlexKubiesa)
-- [@wjk](https://github.com/wixtoolset/wix4/commits?author=wjk)
+- [@cpuwzd](https://github.com/wixtoolset/wix/commits?author=cpuwzd)
+- [@nirbar](https://github.com/wixtoolset/wix/commits?author=nirbar)
+- [@japarson](https://github.com/wixtoolset/wix/commits?author=japarson)
+- [@drolevar](https://github.com/wixtoolset/wix/commits?author=drolevar)
+- [@MarkStega](https://github.com/wixtoolset/wix/commits?author=MarkStega)
+- [@hymccord](https://github.com/wixtoolset/wix/commits?author=hymccord)
+- [@jchoover](https://github.com/wixtoolset/wix/commits?author=jchoover)
+- [@AlexKubiesa](https://github.com/wixtoolset/wix/commits?author=AlexKubiesa)
+- [@wjk](https://github.com/wixtoolset/wix/commits?author=wjk)
 - [@maniglia](https://github.com/wixtoolset/Dtf/commits?author=maniglia)
-- [@mcraiha](https://github.com/wixtoolset/wix4/commits?author=mcraiha)
-- [@StefanStojanovic](https://github.com/wixtoolset/wix4/commits?author=StefanStojanovic)
-- [@ericstj](https://github.com/wixtoolset/wix4/commits?author=ericstj)
-- [@pascalpfeil](https://github.com/wixtoolset/wix4/commits?author=pascalpfeil)
-- [@danielchalmers](https://github.com/wixtoolset/wix4/commits?author=danielchalmers)
-- [@HarmvandenBrand](https://github.com/wixtoolset/wix4/commits?author=HarmvandenBrand)
-- [@sgtatham](https://github.com/wixtoolset/wix4/commits?author=sgtatham)
-- [@paulomorgado](https://github.com/wixtoolset/wix4/commits?author=paulomorgado)
-- [@adnanshaheen](https://github.com/wixtoolset/wix4/commits?author=adnanshaheen)
-- [@FroggieFrog](https://github.com/wixtoolset/wix4/commits?author=FroggieFrog)
-- [@Herohtar](https://github.com/wixtoolset/wix4/commits?author=Herohtar)
-- [@BMurri](https://github.com/wixtoolset/wix4/commits?author=BMurri)
-- [@heaths](https://github.com/wixtoolset/wix4/commits?author=heaths)
-- [@chrpai](https://github.com/wixtoolset/wix4/commits?author=chrpai)
+- [@mcraiha](https://github.com/wixtoolset/wix/commits?author=mcraiha)
+- [@StefanStojanovic](https://github.com/wixtoolset/wix/commits?author=StefanStojanovic)
+- [@ericstj](https://github.com/wixtoolset/wix/commits?author=ericstj)
+- [@pascalpfeil](https://github.com/wixtoolset/wix/commits?author=pascalpfeil)
+- [@danielchalmers](https://github.com/wixtoolset/wix/commits?author=danielchalmers)
+- [@HarmvandenBrand](https://github.com/wixtoolset/wix/commits?author=HarmvandenBrand)
+- [@sgtatham](https://github.com/wixtoolset/wix/commits?author=sgtatham)
+- [@paulomorgado](https://github.com/wixtoolset/wix/commits?author=paulomorgado)
+- [@adnanshaheen](https://github.com/wixtoolset/wix/commits?author=adnanshaheen)
+- [@FroggieFrog](https://github.com/wixtoolset/wix/commits?author=FroggieFrog)
+- [@Herohtar](https://github.com/wixtoolset/wix/commits?author=Herohtar)
+- [@BMurri](https://github.com/wixtoolset/wix/commits?author=BMurri)
+- [@heaths](https://github.com/wixtoolset/wix/commits?author=heaths)
+- [@chrpai](https://github.com/wixtoolset/wix/commits?author=chrpai)
 - [@VolkerGa](https://github.com/wixtoolset/Dtf/commits?author=VolkerGa)
 - [@t-johnson](https://github.com/wixtoolset/Harvesters/commits?author=t-johnson)
 
@@ -280,23 +280,23 @@ WiX v4.0.1 was a maintenance release of WiX v4 that [fixes a number of annoyance
 
 WiX v4 Release Candidate 4 contains [fixes for the -- significantly smaller number of bugs compared to RC3 -- that were reported during Release Candidate 3](https://github.com/wixtoolset/issues/issues?q=is%3Aissue+project%3Awixtoolset%2Fissues%2F6). There is one minor new feature:
 
-- In WixToolset.Netfx.wixext, package groups for .NET Framework v4.8.1 are now available. See [the issue](https://github.com/wixtoolset/issues/issues/7239) and [@barnson's pull request](https://github.com/wixtoolset/wix4/pull/368).
+- In WixToolset.Netfx.wixext, package groups for .NET Framework v4.8.1 are now available. See [the issue](https://github.com/wixtoolset/issues/issues/7239) and [@barnson's pull request](https://github.com/wixtoolset/wix/pull/368).
 
 
 > Release Candidate 3 released Friday, 24-February-2023
 
 WiX v4 Release Candidate 3 contains [fixes for bugs that were reported during Release Candidate 2](https://github.com/wixtoolset/issues/issues?q=is%3Aissue+project%3Awixtoolset%2Fissues%2F5). There are two minor new features:
 
-- WiX MSBuild projects support multi-targeting other projects with a single `ProjectReference`. You can specify multiple platforms, configurations, .NET frameworks, and runtime identifiers. See [@robmen's WIP](https://github.com/wixtoolset/issues/issues/7241) and [pull request](https://github.com/wixtoolset/wix4/pull/356).
-- A new `sys.BUILDARCHSHORT` built-in preprocessor variable helps handle WiX v4's new architecture-specific custom actions. See [issue 7227](https://github.com/wixtoolset/issues/issues/7227) and [@barnson's PR](https://github.com/wixtoolset/wix4/pull/359).
+- WiX MSBuild projects support multi-targeting other projects with a single `ProjectReference`. You can specify multiple platforms, configurations, .NET frameworks, and runtime identifiers. See [@robmen's WIP](https://github.com/wixtoolset/issues/issues/7241) and [pull request](https://github.com/wixtoolset/wix/pull/356).
+- A new `sys.BUILDARCHSHORT` built-in preprocessor variable helps handle WiX v4's new architecture-specific custom actions. See [issue 7227](https://github.com/wixtoolset/issues/issues/7227) and [@barnson's PR](https://github.com/wixtoolset/wix/pull/359).
 
 
 > Release Candidate 2 released Friday, 20-January-2023
 
 WiX v4 Release Candidate 2 contains fixes for bugs that were reported during Release Candidate 1. There are two new features:
 
-- Add `perUserOrMachine` to the `Package/@Scope` options for dual-scope, single-package authoring. See [issue #7137](https://github.com/wixtoolset/issues/issues/7137), [@robmen's code PR](https://github.com/wixtoolset/wix4/pull/327), and [documentation PR](https://github.com/wixtoolset/web/pull/138).
-- Add `DotNetCoreSdkSearch` Burn search to locate .NET (Core) SDKs, like the `DotNetCoreSearch` search for .NET runtimes. See [issue #7058](https://github.com/wixtoolset/issues/issues/7058), [@powercode's code PR](https://github.com/wixtoolset/wix4/pull/294), and [@rseanhall's documentation PR](https://github.com/wixtoolset/web/pull/141).
+- Add `perUserOrMachine` to the `Package/@Scope` options for dual-scope, single-package authoring. See [issue #7137](https://github.com/wixtoolset/issues/issues/7137), [@robmen's code PR](https://github.com/wixtoolset/wix/pull/327), and [documentation PR](https://github.com/wixtoolset/web/pull/138).
+- Add `DotNetCoreSdkSearch` Burn search to locate .NET (Core) SDKs, like the `DotNetCoreSearch` search for .NET runtimes. See [issue #7058](https://github.com/wixtoolset/issues/issues/7058), [@powercode's code PR](https://github.com/wixtoolset/wix/pull/294), and [@rseanhall's documentation PR](https://github.com/wixtoolset/web/pull/141).
 
 
 > Release Candidate 1 released Friday, 16-December-2022
