@@ -1,42 +1,62 @@
 ---
 title: Open Source Maintenance Fee
-description: Check sponsorship and instructions how to accept the WiX Toolset EULA.
+description: Find out if you owe the WiX maintenance fee, pay or check coverage, and accept the EULA.
 ---
 
-import CheckOsmf from '@components/CheckOsmf.astro';
-import { Code } from '@astrojs/starlight/components';
-import quickStartTxt from '@examples/quick-start/example.txt?raw';
+import OsmfButtons from '@components/OsmfButtons.astro';
 
-<a href="https://opensourcemaintenancefee.org/" style='float:right;margin-left:1em'><img src='/images/osmf-logo-square-dark.png' width='146' /></a>
+The [Open Source Maintenance Fee](https://opensourcemaintenancefee.org) funds ongoing maintenance of the WiX Toolset.
 
-The WiX Toolset participates in the [Open Source Maintenance Fee](https://opensourcemaintenancefee.org) to support long-term, sustainable maintenance.
+For WiX v7, you owe the fee if you use the project's binary releases for revenue-generating activities and have
+at least US$10,000 in annual gross revenue. If you already pay the maintainers for support or maintenance, you're
+exempt. WiX v6 introduced the fee under [separate terms](#available-eula-ids).
 
-While the source code remains freely available under the terms of the [LICENSE](https://github.com/wixtoolset/wix/blob/main/LICENSE.TXT), organizations that generate more than $10,000 in annual revenue (as defined by the OSMF terms) are required to sponsor the [`wixtoolset` GitHub organization](https://github.com/sponsors/wixtoolset/) to satisfy the Open Source Maintenance Fee.
+The WiX source code is available under the [Microsoft Reciprocal License](https://github.com/wixtoolset/wix/blob/main/LICENSE.TXT).
 
-:::note
-The Open Source Maintenance Fee was [first introduced in WiX v6](https://github.com/wixtoolset/issues/issues/8974), but the [EULA acceptance enforcement was implemented](https://github.com/wixtoolset/issues/issues/9196) in WiX v7 based on feedback that NuGet does not always present the EULA.
-:::
+<OsmfButtons kind="faq" />
 
+## Pay the maintenance fee
 
-## Check your Maintenance Fee payment status
+You can pay FireGiant or use GitHub Sponsors. [WiX Developer Direct](https://www.firegiant.com/wix-developer-direct/)
+already covers the fee. See [pricing in the FAQ](/wix/osmf/faq/#how-much-is-the-fee).
 
-If you are a FireGiant customer, [log in to your account](https://account.firegiant.com/profile). If you see `Current role: Member of <Your Company Name>` then the maintenance fee is covered by your company's [WiX Developer Direct](https://www.firegiant.com/wix-developer-direct/) plan.
+### Pay FireGiant directly
 
-Otherwise, the verification button may be able to confirm that your GitHub account (or an organization you belong to) pays the maintenance fee for the WiX Toolset. Please note that your organizations' access permissions may prevent this check from succeeding.
+FireGiant bills annually and offers optional auto-renewal. You can pay by card or US bank account, request a quote or
+invoice, use a purchase order, or buy through a reseller. You can also pay an invoice by bank transfer. FireGiant
+issues a signed proof of coverage with a public verification link.
 
-<CheckOsmf returnPath="/wix/osmf/" />
+<OsmfButtons kind="firegiant" />
 
+### Pay through GitHub Sponsors
+
+Sponsor the WiX Toolset at the rate for your organization's size. If you already sponsor WiX, you can keep your
+existing sponsorship.
+
+To switch to FireGiant, select **Check with GitHub** during checkout to link the account or organization that
+sponsors WiX. After your FireGiant payment clears, your signed proof of coverage includes the linked GitHub coverage
+periods. You can then cancel the sponsorship to stop future GitHub charges.
+
+<OsmfButtons kind="github" />
+
+## Check whether your organization is covered
+
+- **FireGiant or WiX Developer Direct:** Check with your work email.
+- **GitHub Sponsors:** Sign in with the sponsoring account or an account that belongs to the sponsoring GitHub organization.
+
+<OsmfButtons kind="check" />
+
+If you're a member of an organization in the [FireGiant account portal](https://account.firegiant.com), you can
+also see its coverage on the **Overview** page.
 
 ## Accept the EULA (WiX v7 and later)
 
-After you have confirmed that the maintenance fee is paid, accept the WiX Toolset EULA using one of the following options.
-The direct acceptance option is designed for use in build scripts and CI/CD. The indirect acceptance is intended for
-occasional manual use. See the table at the bottom of this page for the [full list of EULA IDs](#available-eula-ids).
+Starting in WiX v7, accept the EULA before you build, even if you have coverage or are exempt from the fee. Use the
+[EULA ID for your WiX version](#available-eula-ids).
 
+### Direct acceptance
 
-### Direct Acceptance
-
-The first option to accept the EULA is to add the `AcceptEula` MSBuild property to your .wixproj with the [appropriate EULA ID](#available-eula-ids):
+For build scripts and CI, set the `AcceptEula` property in your `.wixproj`:
 
 ```xml title="MyPackage.wixproj" ins={3}
 <Project Sdk="WixToolset.Sdk/7.0.1">
@@ -46,34 +66,29 @@ The first option to accept the EULA is to add the `AcceptEula` MSBuild property 
 </Project>
 ```
 
-Or use the `-acceptEula` command-line switch to `wix.exe` to specify the EULA ID:
+If you call `wix build` directly, pass `-acceptEula` with the EULA ID:
 
 ```cmd title="C:\src\MySetup" ins="-acceptEula wix7" frame="terminal"
 wix build -acceptEula wix7 *.wxs -o bin\my.msi
 ```
 
-### Indirect Acceptance
+### Indirect acceptance
 
-Alternatively, you can accept the EULA once per-user, per-computer. This is most often used by developers
-who run `wix.exe` commands directly and do not want to specify the command-line switch each time.
+For local development, you can accept the EULA once per user on each computer. Run this WiX command:
 
-```cmd title="C:\src\MySetup" ins="eula accept wix7" frame="terminal"
+```cmd title="C:\src\MySetup" frame="terminal"
 wix eula accept wix7
 ```
 
-MSBuild can also be used to accept the EULA.
+Or run the MSBuild target with your WiX project:
 
-```cmd title="C:\src\MySetup" ins="-t:AcceptEula -p:Version=wix7" frame="terminal"
+```cmd title="C:\src\MySetup" ins="-t:AcceptEula -p:EulaId=wix7" frame="terminal"
 msbuild -t:AcceptEula -p:EulaId=wix7
 ```
 
-
-
 ## Available EULA IDs
 
-The following table provides the EULA ID for each version of the WiX Toolset.
-
-| WiX Version | EULA ID | OSMF Version |
-| ----------- | ------- | ------------ |
-| WiX v6      | N/A     | [v1.0](https://github.com/wixtoolset/wix/blob/v6.0.0/OSMFEULA.txt) |
-| WiX v7      | wix7    | [v1.1](https://github.com/wixtoolset/wix/blob/main/OSMFEULA.txt) |
+| WiX version | EULA ID | OSMF terms |
+| ----------- | ------- | ---------- |
+| WiX v6 | N/A | [v1.0](https://github.com/wixtoolset/wix/blob/v6.0.0/OSMFEULA.txt) |
+| WiX v7 | `wix7` | [v1.1](https://github.com/wixtoolset/wix/blob/main/OSMFEULA.txt) |

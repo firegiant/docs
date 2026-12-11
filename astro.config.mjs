@@ -78,7 +78,10 @@ export default defineConfig({
 
         { label: 'WiX Toolset', collapsed: true, items: [
           'wix',
-          'wix/osmf',
+          { label: 'Open Source Maintenance Fee', items: [
+            { label: 'Pay the fee', link: 'wix/osmf/' },
+            { label: 'FAQ', link: 'wix/osmf/faq/' },
+          ] },
           'wix/using-wix',
           'wix/gethelp',
 

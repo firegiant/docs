@@ -1,0 +1,42 @@
+---
+// One button on the OSMF page. kind="firegiant" opens the page where an organization pays FireGiant the fee.
+// kind="github" opens the WiX Toolset's GitHub Sponsors page. kind="check" opens the account portal's Status Check,
+// where a person checks coverage paid to FireGiant or through GitHub Sponsors. kind="faq" opens the OSMF FAQ page.
+const buttons = {
+  firegiant: { href: "https://account.firegiant.com/buy/osmf", label: "Pay FireGiant" },
+  github: { href: "https://github.com/sponsors/wixtoolset/", label: "Sponsor on GitHub" },
+  check: { href: "https://account.firegiant.com/osmf/check", label: "Check your coverage" },
+  faq: { href: "/wix/osmf/faq/", label: "Read the OSMF FAQ" },
+};
+
+const { href, label } = buttons[Astro.props.kind];
+---
+
+<div class="osmf-buttons">
+  <a class="osmf-button" href={href}>{label}</a>
+</div>
+
+<style>
+  .osmf-buttons {
+    margin-block: 1.5rem;
+  }
+
+  .osmf-button {
+    display: inline-block;
+    padding: 0.65rem 1.25rem;
+    border-radius: 999px;
+    background: #1f6f43;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    line-height: 1;
+    transition: background-color 120ms ease, box-shadow 120ms ease;
+  }
+
+  .osmf-button:hover,
+  .osmf-button:focus {
+    background: #238552;
+    box-shadow: 0 0 0 3px rgba(31, 111, 67, 0.25);
+    outline: none;
+  }
+</style>
