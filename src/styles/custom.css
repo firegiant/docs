@@ -32,6 +32,30 @@
   --sl-color-black: #ffffff;
 }
 
+:root[data-theme='light'] header.header {
+  .fg-social a:hover {
+    color: #ffffff;
+  }
+
+  :is(starlight-theme-select, starlight-lang-select) {
+    label {
+      color: #c8c0be;
+    }
+
+    label:hover {
+      color: #ffffff;
+    }
+
+    select {
+      color-scheme: dark;
+    }
+
+    option {
+      color: #f3ecea;
+    }
+  }
+}
+
 /* Overrides */
 
 :root {

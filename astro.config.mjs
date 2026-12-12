@@ -21,8 +21,7 @@ export default defineConfig({
     },
   },
   markdown: {
-    processor: unified(),
-    remarkPlugins: [remarkHeadingId],
+    processor: unified({ remarkPlugins: [remarkHeadingId] }),
   },
   integrations: [
     sitemap({
@@ -38,7 +37,7 @@ export default defineConfig({
         { icon: 'github', label: 'GitHub', href: 'https://github.com/firegiant/docs/' },
         { icon: 'youtube', label: 'YouTube', href: 'https://youtube.com/@firegiantco/' },
         { icon: 'email', label: 'Contact', href: 'https://www.firegiant.com/contact/' },
-        { icon: 'rss', label: 'RSS', href: 'https://www.firegiant.com/blog/rss.xml' },
+        { icon: 'rss', label: 'Blog', href: 'https://www.firegiant.com/blog/' },
       ],
       customCss: [
         './src/styles/custom.css',
