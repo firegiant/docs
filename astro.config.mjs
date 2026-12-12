@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import remarkHeadingId from 'remark-heading-id';
 import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
+import { unified } from '@astrojs/markdown-remark';
 
 // import astroBrokenLinksChecker from 'astro-broken-link-checker';
 
@@ -20,6 +21,7 @@ export default defineConfig({
     },
   },
   markdown: {
+    processor: unified(),
     remarkPlugins: [remarkHeadingId],
   },
   integrations: [
@@ -53,7 +55,7 @@ export default defineConfig({
         SiteTitle: './src/components/starlight/SiteTitle.astro',
       },
       sidebar: [
-        { label: 'Quick Start', collapsed: false, autogenerate: { directory: 'quick-start', collapsed: true } },
+        { label: 'Quick Start', collapsed: false, items: [{ autogenerate: { directory: 'quick-start', collapsed: true } }] },
 
         { label: 'HeatWave', collapsed: true, items: [
           'heatwave',
@@ -67,9 +69,9 @@ export default defineConfig({
           { label: 'Build Tools', collapsed: true, items: [
             'heatwave/build-tools',
             'heatwave/build-tools/firegiant-licensing',
-            { label: 'Advanced Harvesting', collapsed: true, autogenerate: { directory: '/heatwave/build-tools/harvesting' } },
-            { label: 'Bundle Application Framework', collapsed: true, autogenerate: { directory: '/heatwave/build-tools/fgba' } },
-            { label: 'MSIX', collapsed: true, autogenerate: { directory: '/heatwave/build-tools/msix' } },
+            { label: 'Advanced Harvesting', collapsed: true, items: [{ autogenerate: { directory: '/heatwave/build-tools/harvesting', collapsed: true } }] },
+            { label: 'Bundle Application Framework', collapsed: true, items: [{ autogenerate: { directory: '/heatwave/build-tools/fgba', collapsed: true } }] },
+            { label: 'MSIX', collapsed: true, items: [{ autogenerate: { directory: '/heatwave/build-tools/msix', collapsed: true } }] },
             'heatwave/build-tools/driver',
             'heatwave/build-tools/protected-services',
             'heatwave/build-tools/support',
@@ -85,16 +87,16 @@ export default defineConfig({
           'wix/using-wix',
           'wix/gethelp',
 
-          { label: 'What\'s new in WiX', collapsed: true, autogenerate: { directory: '/wix/whatsnew' } },
+          { label: 'What\'s new in WiX', collapsed: true, items: [{ autogenerate: { directory: '/wix/whatsnew', collapsed: true } }] },
 
           { label: 'Tutorial', collapsed: true, items: [
             { label: 'Tutorial Introduction', link: 'wix/tutorial/' },
-            { label: 'Sprint 1: Welcome to the team', collapsed: true, autogenerate: { directory: 'wix/tutorial/sprint1' } },
-            { label: 'Sprint 2: Installing the app', collapsed: true, autogenerate: { directory: 'wix/tutorial/sprint2' } },
+            { label: 'Sprint 1: Welcome to the team', collapsed: true, items: [{ autogenerate: { directory: 'wix/tutorial/sprint1', collapsed: true } }] },
+            { label: 'Sprint 2: Installing the app', collapsed: true, items: [{ autogenerate: { directory: 'wix/tutorial/sprint2', collapsed: true } }] },
 
-            { label: 'Sprint 3: Testing, virtually', collapsed: true, autogenerate: { directory: 'wix/tutorial/sprint3' } },
-            { label: 'Sprint 4: Blocking packages', collapsed: true, autogenerate: { directory: 'wix/tutorial/sprint4' } },
-            { label: 'Sprint 5: Using WiX extensions', collapsed: true, autogenerate: { directory: 'wix/tutorial/sprint5' } },
+            { label: 'Sprint 3: Testing, virtually', collapsed: true, items: [{ autogenerate: { directory: 'wix/tutorial/sprint3', collapsed: true } }] },
+            { label: 'Sprint 4: Blocking packages', collapsed: true, items: [{ autogenerate: { directory: 'wix/tutorial/sprint4', collapsed: true } }] },
+            { label: 'Sprint 5: Using WiX extensions', collapsed: true, items: [{ autogenerate: { directory: 'wix/tutorial/sprint5', collapsed: true } }] },
 
             { label: 'Product Backlog', link: 'wix/tutorial/product-backlog/' },
           ] },
@@ -112,56 +114,56 @@ export default defineConfig({
             'wix/tools/wixexe'
           ] },
 
-          { label: 'WiX extensions and custom actions', collapsed: true, autogenerate: { directory: '/wix/tools/wixext' } },
-          { label: 'Burn', collapsed: true, autogenerate: { directory: '/wix/tools/burn' } },
+          { label: 'WiX extensions and custom actions', collapsed: true, items: [{ autogenerate: { directory: '/wix/tools/wixext', collapsed: true } }] },
+          { label: 'Burn', collapsed: true, items: [{ autogenerate: { directory: '/wix/tools/burn', collapsed: true } }] },
 
-          { label: 'Development', collapsed: true, autogenerate: { directory: '/wix/development' } },
+          { label: 'Development', collapsed: true, items: [{ autogenerate: { directory: '/wix/development', collapsed: true } }] },
           { label: 'WiX v3', badge: { text: 'deprecated', variant: 'danger' }, collapsed: true, items: [
             'wix/wix3',
             { label: 'WiX v3 Tutorial', badge: { text: 'deprecated', variant: 'danger' }, collapsed: true, items: [
               'wix3/tutorial',
-              { label: 'Getting Started', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Getting Started' } },
-              { label: 'User Interface', collapsed: true, autogenerate: { directory: '/wix3/tutorial/User Interface' } },
-              { label: 'Events and Actions', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Events and Actions' } },
-              { label: 'Upgrades and Modularization', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Upgrades and Modularization' } },
-              { label: 'Net and .NET', collapsed: true, autogenerate: { directory: '/wix3/tutorial/net-and-net' } },
-              { label: 'COM, Expression Syntax, Miscellanea', collapsed: true, autogenerate: { directory: '/wix3/tutorial/COM, Expression Syntax, Miscellanea' } },
-              { label: 'SQL', collapsed: true, autogenerate: { directory: '/wix3/tutorial/SQL' } },
-              { label: 'User Interface Revisited', collapsed: true, autogenerate: { directory: '/wix3/tutorial/User Interface Revisited' } },
-              { label: 'Transforms', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Transforms' } },
-              { label: 'Standard Libraries', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Standard Libraries' } },
-              { label: 'Localization', collapsed: true, autogenerate: { directory: '/wix3/tutorial/Localization' } }
+              { label: 'Getting Started', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Getting Started', collapsed: true } }] },
+              { label: 'User Interface', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/User Interface', collapsed: true } }] },
+              { label: 'Events and Actions', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Events and Actions', collapsed: true } }] },
+              { label: 'Upgrades and Modularization', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Upgrades and Modularization', collapsed: true } }] },
+              { label: 'Net and .NET', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/net-and-net', collapsed: true } }] },
+              { label: 'COM, Expression Syntax, Miscellanea', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/COM, Expression Syntax, Miscellanea', collapsed: true } }] },
+              { label: 'SQL', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/SQL', collapsed: true } }] },
+              { label: 'User Interface Revisited', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/User Interface Revisited', collapsed: true } }] },
+              { label: 'Transforms', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Transforms', collapsed: true } }] },
+              { label: 'Standard Libraries', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Standard Libraries', collapsed: true } }] },
+              { label: 'Localization', collapsed: true, items: [{ autogenerate: { directory: '/wix3/tutorial/Localization', collapsed: true } }] }
             ] },
           ] },
         ] },
 
         { label: 'API Reference', collapsed: true, items: [
-          { label: 'FireGiant Bundle Application Framework API', collapsed: true, autogenerate: { directory: '/firegiant/api/firegiantbundleapplicationframework' } },
-          { label: 'WiX Toolset API', collapsed: true, autogenerate: { directory: '/wix/api' } },
+          { label: 'FireGiant Bundle Application Framework API', collapsed: true, items: [{ autogenerate: { directory: '/firegiant/api/firegiantbundleapplicationframework', collapsed: true } }] },
+          { label: 'WiX Toolset API', collapsed: true, items: [{ autogenerate: { directory: '/wix/api', collapsed: true } }] },
           ] },
         { label: 'Schema Reference', collapsed: true, items: [
-          { label: 'WiX Core Schema', collapsed: true, autogenerate: { directory: '/wix/schema/wxs' } },
-          { label: 'Localization Schema', collapsed: true, autogenerate: { directory: '/wix/schema/wxl' } },
-          { label: 'Bootstrapper Application Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/bal' } },
-          { label: 'COM+ Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/complus' } },
-          { label: 'Dependency Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/dependency' } },
-          { label: 'DifxApp Extension Schema', badge: { text: 'deprecated', variant: 'danger' }, collapsed: true, autogenerate: { directory: '/wix/schema/difxapp' } },
-          { label: 'DirectX Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/directx' } },
-          { label: 'Firewall Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/firewall' } },
-          { label: 'HTTP Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/http' } },
-          { label: 'IIS Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/iis' } },
-          { label: 'MSMQ Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/msmq' } },
-          { label: '.NET Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/netfx' } },
-          { label: 'PowerShell Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/powershell' } },
-          { label: 'SQL Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/sql' } },
-          { label: 'UI Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/ui' } },
-          { label: 'Util Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/util' } },
-          { label: 'VisualStudio Extension Schema', collapsed: true, autogenerate: { directory: '/wix/schema/vs' } },
+          { label: 'WiX Core Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/wxs', collapsed: true } }] },
+          { label: 'Localization Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/wxl', collapsed: true } }] },
+          { label: 'Bootstrapper Application Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/bal', collapsed: true } }] },
+          { label: 'COM+ Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/complus', collapsed: true } }] },
+          { label: 'Dependency Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/dependency', collapsed: true } }] },
+          { label: 'DifxApp Extension Schema', badge: { text: 'deprecated', variant: 'danger' }, collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/difxapp', collapsed: true } }] },
+          { label: 'DirectX Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/directx', collapsed: true } }] },
+          { label: 'Firewall Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/firewall', collapsed: true } }] },
+          { label: 'HTTP Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/http', collapsed: true } }] },
+          { label: 'IIS Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/iis', collapsed: true } }] },
+          { label: 'MSMQ Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/msmq', collapsed: true } }] },
+          { label: '.NET Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/netfx', collapsed: true } }] },
+          { label: 'PowerShell Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/powershell', collapsed: true } }] },
+          { label: 'SQL Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/sql', collapsed: true } }] },
+          { label: 'UI Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/ui', collapsed: true } }] },
+          { label: 'Util Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/util', collapsed: true } }] },
+          { label: 'VisualStudio Extension Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/vs', collapsed: true } }] },
 
-          { label: 'Theme UI Schema', collapsed: true, autogenerate: { directory: '/wix/schema/thmutil' } },
+          { label: 'Theme UI Schema', collapsed: true, items: [{ autogenerate: { directory: '/wix/schema/thmutil', collapsed: true } }] },
 
-          { label: 'HeatWave Build Tools Schema', badge: { text: 'FireGiant', variant: 'caution' }, collapsed: true, autogenerate: { directory: '/firegiant/schema/buildtools' } },
-          { label: 'HeatWave Build Tools MSIX Schema', badge: { text: 'FireGiant', variant: 'caution' }, collapsed: true, autogenerate: { directory: '/firegiant/schema/msix' } }
+          { label: 'HeatWave Build Tools Schema', badge: { text: 'FireGiant', variant: 'caution' }, collapsed: true, items: [{ autogenerate: { directory: '/firegiant/schema/buildtools', collapsed: true } }] },
+          { label: 'HeatWave Build Tools MSIX Schema', badge: { text: 'FireGiant', variant: 'caution' }, collapsed: true, items: [{ autogenerate: { directory: '/firegiant/schema/msix', collapsed: true } }] }
         ] },
       ],
     })

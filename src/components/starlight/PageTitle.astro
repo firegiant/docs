@@ -2,7 +2,7 @@
 import { PRIORITY_PAGEFIND_TITLE_WEIGHT, isPrioritySearchSlug } from '../../utils/pagefind';
 
 const PAGE_TITLE_ID = '_top';
-const slug = Astro.locals.starlightRoute.entry.slug;
+const slug = Astro.locals.starlightRoute.id;
 const dataAttributes = isPrioritySearchSlug(slug)
   ? { 'data-pagefind-weight': PRIORITY_PAGEFIND_TITLE_WEIGHT }
   : {};

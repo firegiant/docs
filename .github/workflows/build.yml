@@ -9,11 +9,12 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v7.0.1
-    - name: Setup Vite+
-      uses: voidzero-dev/setup-vp@v1.16.1
+    # Installs the pnpm and Node.js versions pinned in package.json's devEngines,
+    # then runs `pnpm install --frozen-lockfile`.
+    - name: Setup pnpm and Node.js
+      uses: pnpm/setup@v3.2.0
       with:
-        node-version: 24
         cache: true
-        run-install: true
+        require-lockfile: true
     - name: Build
-      run: vp run build
+      run: pnpm run build
