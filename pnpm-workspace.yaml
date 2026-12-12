@@ -38,3 +38,6 @@ minimumReleaseAgeExclude:
   - 'shiki@4.6.1'
   - 'tinyexec@1.5.1'
   - 'vite@8.4.2'
+
+overrides:
+  css-what: 8.1.0

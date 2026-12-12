@@ -14,11 +14,10 @@
     "@astrojs/sitemap": "3.7.8",
     "@astrojs/starlight": "0.43.3",
     "astro": "7.5.1",
-    "remark-heading-id": "1.0.1",
-    "sharp": "0.34.5"
+    "remark-heading-id": "1.0.1"
   },
   "devDependencies": {
-    "playwright": "1.58.2"
+    "playwright": "1.65.2"
   },
   "devEngines": {
     "runtime": {
