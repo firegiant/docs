@@ -6,24 +6,30 @@
     "dev": "astro dev",
     "pages:dev": "wrangler pages dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "crawl:broken-links": "node scripts/crawl-broken-links.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "3.7.0",
-    "@astrojs/starlight": "0.37.6",
-    "astro": "5.18.0",
+    "@astrojs/markdown-remark": "7.4.0",
+    "@astrojs/sitemap": "3.7.8",
+    "@astrojs/starlight": "0.43.3",
+    "astro": "7.5.1",
     "remark-heading-id": "1.0.1",
     "sharp": "0.34.5"
   },
   "devDependencies": {
-    "playwright": "1.58.2",
-    "vite-plus": "0.3.2"
+    "playwright": "1.58.2"
   },
   "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "24",
+      "onFail": "warn"
+    },
     "packageManager": {
       "name": "pnpm",
-      "version": "11.24.0",
-      "onFail": "warn"
+      "version": "12.29.0",
+      "onFail": "download"
     }
   }
 }

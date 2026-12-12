@@ -4,8 +4,8 @@ import { getEntry, getCollection } from "astro:content";
 const { postCount = 10 } = Astro.props;
 
 const posts = (await getCollection("docs"))
-  ?.filter((x) => x.slug.startsWith("news"))
-  .sort((a, b) => b.slug.localeCompare(a.slug));
+  ?.filter((x) => x.id.startsWith("news"))
+  .sort((a, b) => b.id.localeCompare(a.id));
 ---
 
 <ul
@@ -15,7 +15,7 @@ const posts = (await getCollection("docs"))
   {
     posts.slice(0, postCount).map((post) => (
       <li>
-        <a href={`${post.slug}`}>{post.data.title}</a>
+        <a href={`${post.id}`}>{post.data.title}</a>
       </li>
     ))
   }
