@@ -4,7 +4,7 @@ sidebar:
   order: 1
 ---
 
-The HeatWave Build Tools require a license file, a `.fglic`, to be available on developer and build machines. The license file is only used by the build tools and does **not** need to be distributed with the built installation packages. You can download your license file from [your FireGiant Account's License page][lp].
+The HeatWave Build Tools require a license file, a `.fglic`, to be available on developer and build machines. The license file is only used by the build tools and does **not** need to be distributed with the built installation packages. To get your license file, email [support@firegiant.com](mailto:support@firegiant.com).
 
 
 ## License file placement
@@ -18,7 +18,4 @@ There are three options where you can place the license file.
 3. MSBuild Property - if for some reason, a common parent folder for your .wixprojs is not available you can set the `FireGiantLicenseFile` property in your .wixproj to the full path to your .fglic file. When this option is used, the other two options are ignored.
 
 
-Again, a license file is only necessary for the build tools. The installation packages you create do not need to be concerned with FireGiant licensing. [Download (or create) your license file now][lp].
-
-
-[lp]: https://account.firegiant.com/licenses/
+Again, a license file is only necessary for the build tools. The installation packages you create do not need to be concerned with FireGiant licensing.
