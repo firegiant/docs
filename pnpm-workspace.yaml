@@ -39,5 +39,8 @@ minimumReleaseAgeExclude:
   - 'tinyexec@1.5.1'
   - 'vite@8.4.2'
 
+# Temporary for SVGO 4.1.0. Remove both overrides when SVGO updates, then
+# regenerate the lockfile and run pnpm audit to check css-what and domutils.
 overrides:
-  css-what: 8.1.0
+  'svgo@4.1.0>css-select': 7.0.0
+  'svgo@4.1.0>css-what': 8.1.0
