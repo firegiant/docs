@@ -14,7 +14,8 @@ Installs and uninstalls kernel and file system drivers.
   <BlockReference
     content={{
       title: "BinaryPath",
-      type: "string"
+      type: "string",
+      required: true
     }}
   >
   A formatted property that resolves to the path of the driver binary.
@@ -49,7 +50,7 @@ Installs and uninstalls kernel and file system drivers.
       type: "string"
     }}
   >
-  Unique identifier for this driver configuration. This value will generated if not specified.
+  Unique identifier for this driver configuration. This value will be generated if not specified.
   </BlockReference>
 
   <BlockReference
