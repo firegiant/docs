@@ -16,7 +16,7 @@ sidebar:
 WiX v7 continues our annual release cadence, first introduced with WiX v4 way back in 2023. This release contains a normal number of features and fixes but the highlights are:
 
 - Burn now supports dual-purpose MSI packages in bundles, which lets a user choose to install a bundle per-user or per-machine at install time.
-- WiX v7 adopts the OSMF EULA v1.1 that avoids requiring a fee until you make at least US$10,000 a year from your projects that use WiX and requires explicit acceptance of the EULA.
+- WiX v7 adopts the OSMF EULA v1.1, which requires no fee if your annual gross revenue is less than US$10,000, and requires explicit acceptance of the EULA.
 - Extra-long paths (i.e., paths longer than 260 characters) are now generally supported for locating payloads in packages.
 
 See [the release notes](/wix/whatsnew/releasenotes/#wix-v7) for details about this release.
@@ -35,9 +35,9 @@ WiX v6 contains a number of bug fixes and new features, and introduces an Open S
 
 To ensure the long-term sustainability of the WiX Toolset, starting in WiX v6, use of the project requires an [Open Source Maintenance Fee](https://opensourcemaintenancefee.org). While the source code is freely available under the terms of the [LICENSE](https://github.com/wixtoolset/wix/blob/main/LICENSE.TXT), other aspects of the project--including opening issues and downloading releases--require adherence to the Maintenance Fee.
 
-In short, if you use this project to generate revenue, the [Open Source Maintenance Fee is required](https://opensourcemaintenancefee.org).
+To find out whether you owe the fee, see [Who pays the fee?](/wix/osmf/faq/#who-pays-the-fee)
 
-To pay the Maintenance Fee, [become a Sponsor](https://github.com/sponsors/wixtoolset).
+To pay the Maintenance Fee, [pay FireGiant directly or sponsor WiX on GitHub](/wix/osmf/#pay-the-maintenance-fee).
 
 
 ### GUIDs are now optional for upgrade codes
