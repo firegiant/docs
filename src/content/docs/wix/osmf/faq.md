@@ -21,9 +21,18 @@ Use your organization's total employee count to find your tier.
 | 20 to 100 | US$480 per year | US$40 per month |
 | More than 100 | US$720 per year | US$60 per month |
 
-## Our company can't pay through GitHub Sponsors. How do we pay?
+## How do we pay?
 
-[Pay FireGiant directly](/wix/osmf/#pay-firegiant-directly). You don't need a GitHub account.
+**[Pay FireGiant directly](https://account.firegiant.com/buy/osmf)**
+
+- Pay yearly by card, bank transfer, invoice or purchase order
+- Full reseller support with self-service quotes, ordering, and payment
+- Get a signed proof of coverage for your auditors and customers
+- No GitHub account needed
+
+**Prefer GitHub?** Select a monthly tier on the [WiX Toolset's GitHub Sponsors page](https://github.com/sponsors/wixtoolset).
+
+When choosing a tier, be sure to count all of your employees -- not just those using WiX.
 
 ## Can we get a quote and pay by invoice or purchase order?
 
