@@ -8,8 +8,7 @@ the program across projects, see the [Open Source Maintenance Fee FAQ](https://o
 
 ## Who pays the fee?
 
-For WiX v7, you owe the fee if you use the project's binaries for revenue-generating activities and have at least
-US$10,000 in annual gross revenue. If you already pay the maintainers for support or maintenance, you're exempt.
+For WiX v7, you owe the fee if you use the project's binary releases and have at least US$10,000 in annual gross revenue. If you already pay the maintainers for support or maintenance, you're exempt.
 [WiX v6 has separate terms.](/wix/osmf/#available-eula-ids)
 
 ## How much is the fee?
@@ -47,12 +46,11 @@ bills the reseller and issues coverage in your organization's name.
 
 ## We use WiX only for internal tools. Do we pay?
 
-Yes, if those tools support revenue-generating activities and you meet the terms for your WiX version.
+Yes, if your organization has at least US$10,000 in annual gross revenue. What you use WiX for doesn't matter.
 
 ## Our product is free, but our organization makes money. Do we pay?
 
-Yes, if the product supports revenue-generating activities, such as advertising or paid services, and you meet
-the terms for your WiX version.
+Yes, if your organization has at least US$10,000 in annual gross revenue. What you use WiX for doesn't matter.
 
 ## Can our company use WiX free while we evaluate it?
 
@@ -61,8 +59,8 @@ The same fee rules apply during evaluation. If you owe the fee, you can pay for 
 
 ## I'm an individual developer. What counts toward the US$10,000?
 
-Count gross revenue from work that uses WiX, such as product sales or client work. Your employer's coverage applies
-to work you do as an employee.
+Count all of your business's gross revenue, including freelance work. A salary from an employer doesn't count. Your
+employer's coverage applies to work you do as an employee.
 
 ## We're a government agency with no sales. Do we pay?
 

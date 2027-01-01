@@ -34,7 +34,7 @@ the Windows installation engine.
 The WiX Toolset participates in the [Open Source Maintenance Fee](https://opensourcemaintenancefee.org) to support long-term, sustainable maintenance.
 
 While the source code remains freely available under the [LICENSE](https://github.com/wixtoolset/wix/blob/main/LICENSE.TXT),
-revenue-generating use of the project’s releases requires participation in the Maintenance Fee.
+use of the project’s releases requires the Maintenance Fee if you have at least US$10,000 in annual gross revenue. You can pay FireGiant directly or sponsor WiX on GitHub.
 
 [Learn how OSMF applies to WiX, including verification and EULA acceptance.](/wix/osmf/)
 
